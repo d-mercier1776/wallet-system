@@ -1,0 +1,30 @@
+# Compiled object files
+*.o
+*.obj
+
+# Compiled static and dynamic libraries
+*.a
+*.so
+*.dll
+*.dylib
+*.lib
+
+# Executables
+*.exe
+*.out
+*.app
+
+# CMake build directory
+/build/
+/build*/
+
+# Makefile auto-generated files
+*.d
+
+
+
+# Cache files
+*.cache
+
+# Backup / temp
+*~
