@@ -1,5 +1,4 @@
-#include "account.h"
-
+#include "account.hpp"
 
 namespace wallet{
 
@@ -23,4 +22,7 @@ double Account::getBalance() const{
 	return balance_;
 }
 
+int Account::getAccountId() const{
+	return account_id_;
+}
 }

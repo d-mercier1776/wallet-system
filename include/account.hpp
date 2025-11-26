@@ -20,5 +20,6 @@ namespace wallet{
 		void withdraw(double amount);
 
 		double getBalance()	const;
+		int getAccountId() const;
 	};
 }
